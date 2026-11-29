@@ -54,6 +54,7 @@
 - [Recraft](https://www.recraft.ai) — 矢量与品牌素材
 - [Canva](https://www.canva.com) — 设计模板 + AI 生成，商用素材齐
 - [LiblibAI](https://www.liblib.art) — 中文模型社区，在线跑图不折腾显卡
+- [Nor Canvas](https://norcanvas.com/) — 托管无限画布，适合要在同一画布上组合图像、文本和短视频的创作者；生成需登录，按积分预付，不是本地开源工作流
 
 ## 视频
 
