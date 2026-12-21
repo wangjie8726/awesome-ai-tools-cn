@@ -104,6 +104,7 @@
 - [Ollama](https://ollama.com) — 本地跑模型，一条命令起
 - [LM Studio](https://lmstudio.ai) — 图形界面跑本地模型
 - [OpenRouter](https://openrouter.ai) — 一个 key 调多家模型
+- [AI Panel](https://github.com/ai-dashboad/ai-panel) — 开源自托管 AI API 网关 / Token 中转站系统，兼容 OpenAI 与 Anthropic
 - [Dify](https://dify.ai) — 可视化搭 Agent 与工作流
 - [扣子 Coze](https://www.coze.cn) — 字节的智能体平台，国内可用
 
