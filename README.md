@@ -61,6 +61,7 @@
 - [Runway](https://runwayml.com) — 运镜可控，后期工具链齐
 - [可灵 AI](https://klingai.kuaishou.com) — 中文提示词 + 人物表演
 - [Pika](https://pika.art) — 特效玩法，上手快
+- [LobbyClip](https://www.lobbyclip.com/) — 适合想用朋友、情侣或宠物双图制作酒店大堂双人短视频的用户；排版预览免费，MP4 生成为按次付费，视频为 1–15 秒
 - [Luma Dream Machine](https://lumalabs.ai) — 镜头运动自然
 - [HeyGen](https://www.heygen.com) — 数字人口播与多语言配音
 - [剪映](https://www.capcut.cn) — 剪辑 + AI 字幕/配音，国内主力
